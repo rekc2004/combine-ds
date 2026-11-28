@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.local.json
+dist/
+docs/GRAPH.md
+.dsh/combine/
+/PROJECT.md
+/LESSONS.md
+/TOOLS.json
